@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/eab8d50bcb7740c9af41c379b9be9b58/artifacts
+end_time: 1764594157267
+entry_point_name: ''
+experiment_id: '234668988641688479'
+lifecycle_stage: active
+run_id: eab8d50bcb7740c9af41c379b9be9b58
+run_name: XGBClassifier With SMOTE
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764593768593
+status: 4
+tags: []
+user_id: djadh

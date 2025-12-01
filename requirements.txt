@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+xgboost
+mlflow
+imbalanced-learn
+dagshub
+ipykernel

@@ -1,0 +1,11 @@
+artifact_location: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/144130400808703539/models/m-91560c9242a3432e891af0de7adfd0ab/artifacts
+creation_timestamp: 1764592367590
+experiment_id: '144130400808703539'
+last_updated_timestamp: 1764592367590
+lifecycle_stage: active
+model_id: m-91560c9242a3432e891af0de7adfd0ab
+model_type: ''
+name: Logistic Regression
+source_run_id: e140d9a479344d22bb72828f54559752
+status: 1
+status_message: null

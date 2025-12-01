@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/23c197eebc1f449c9804108fcf66ab18/artifacts
+end_time: 1764593763455
+entry_point_name: ''
+experiment_id: '234668988641688479'
+lifecycle_stage: active
+run_id: 23c197eebc1f449c9804108fcf66ab18
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764593759348
+status: 3
+tags: []
+user_id: djadh

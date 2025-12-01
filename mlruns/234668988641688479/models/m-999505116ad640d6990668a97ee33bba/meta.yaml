@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/models/m-999505116ad640d6990668a97ee33bba/artifacts
+creation_timestamp: 1764593754458
+experiment_id: '234668988641688479'
+last_updated_timestamp: 1764593759285
+model_id: m-999505116ad640d6990668a97ee33bba
+model_type: ''
+name: model
+source_run_id: ee5ef286cb3d436fadffa08fc4297795
+status: 2
+status_message: null

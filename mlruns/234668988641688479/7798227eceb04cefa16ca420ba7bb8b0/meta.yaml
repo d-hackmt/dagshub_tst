@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/7798227eceb04cefa16ca420ba7bb8b0/artifacts
+end_time: 1764594221260
+entry_point_name: ''
+experiment_id: '234668988641688479'
+lifecycle_stage: active
+run_id: 7798227eceb04cefa16ca420ba7bb8b0
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764594217470
+status: 3
+tags: []
+user_id: djadh

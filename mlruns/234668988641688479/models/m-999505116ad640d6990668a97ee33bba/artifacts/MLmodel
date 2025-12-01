@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/models/m-999505116ad640d6990668a97ee33bba/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-999505116ad640d6990668a97ee33bba
+model_size_bytes: 792
+model_uuid: m-999505116ad640d6990668a97ee33bba
+prompts: null
+run_id: ee5ef286cb3d436fadffa08fc4297795
+utc_time_created: '2025-12-01 12:55:54.602316'

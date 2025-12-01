@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/234668988641688479/models/m-6a4bd91905624b4ba1549943d483b691/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.10.18
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.1.2
+mlflow_version: 3.6.0
+model_id: m-6a4bd91905624b4ba1549943d483b691
+model_size_bytes: 137746
+model_uuid: m-6a4bd91905624b4ba1549943d483b691
+prompts: null
+run_id: 9e5ad732ed8e4b8088eead5c1492bd35
+utc_time_created: '2025-12-01 13:03:50.966959'

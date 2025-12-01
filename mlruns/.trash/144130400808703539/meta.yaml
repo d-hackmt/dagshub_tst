@@ -1,0 +1,8 @@
+artifact_location: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/144130400808703539
+creation_time: 1764592294611
+experiment_id: '144130400808703539'
+last_update_time: 1764593606756
+lifecycle_stage: deleted
+name: First Experiment
+tags:
+  mlflow.experimentKind: custom_model_development

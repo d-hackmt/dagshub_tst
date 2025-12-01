@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/144130400808703539/e140d9a479344d22bb72828f54559752/artifacts
+deleted_time: 1764593606756
+end_time: 1764592373730
+entry_point_name: ''
+experiment_id: '144130400808703539'
+lifecycle_stage: deleted
+run_id: e140d9a479344d22bb72828f54559752
+run_name: painted-bass-993
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764592295035
+status: 4
+tags: []
+user_id: djadh

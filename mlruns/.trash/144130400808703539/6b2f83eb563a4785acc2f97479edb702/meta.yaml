@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/144130400808703539/6b2f83eb563a4785acc2f97479edb702/artifacts
+deleted_time: 1764593606756
+end_time: 1764592382248
+entry_point_name: ''
+experiment_id: '144130400808703539'
+lifecycle_stage: deleted
+run_id: 6b2f83eb563a4785acc2f97479edb702
+run_name: luxuriant-gnat-697
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764592377599
+status: 3
+tags: []
+user_id: djadh

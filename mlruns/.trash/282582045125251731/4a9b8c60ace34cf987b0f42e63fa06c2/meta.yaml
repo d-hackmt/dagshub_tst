@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/djadh/Downloads/mlflow_dagshub_demo-main/mlruns/282582045125251731/4a9b8c60ace34cf987b0f42e63fa06c2/artifacts
+deleted_time: 1764593606756
+end_time: 1764593010863
+entry_point_name: ''
+experiment_id: '282582045125251731'
+lifecycle_stage: deleted
+run_id: 4a9b8c60ace34cf987b0f42e63fa06c2
+run_name: XGBClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764593005804
+status: 3
+tags: []
+user_id: djadh
